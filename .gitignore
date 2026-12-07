@@ -1,0 +1,22 @@
+# Python bytecode & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local test & backup outputs
+backups/
+*.bak
+
+# Never commit Hytale copyrighted server binaries or local OAuth credentials
+HytaleServer.jar
+HytaleServer.aot
+Assets.zip
+auth.key
+auth.enc
+
+# OS metadata
+.DS_Store
+Thumbs.db
