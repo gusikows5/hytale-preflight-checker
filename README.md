@@ -135,14 +135,14 @@ Continuous Integration runs automatically on every push and pull request across 
 
 ## Need a Turnkey Hytale Java 25 Server, Season Pass Plugin, or Zero-VPS Tebex Storefront?
 
-**Hytale Pre-Flight Checker** is part of the [**OrbisForge Studio**](https://gusikows5.github.io/orbisforge/) commercial Hytale server infrastructure suite. Deploy a complete monetized network in 5 minutes without org.slf4j crashes, crash-rollback reward dupes, or £12.50/mo SaaS theme fees:
+**Hytale Pre-Flight Checker** is part of the [**OrbisForge Studio**](https://orbisforge.dev/) commercial Hytale server infrastructure suite. Deploy a complete monetized network in 5 minutes without org.slf4j crashes, crash-rollback reward dupes, or £12.50/mo SaaS theme fees:
 
 | Commercial Release | Highlights | Live Preview & Instant License |
 | :--- | :--- | :--- |
-| **Complete Commercial Bundle** (**$49.99** — *Save $10.98*) | All 3 production releases below pre-wired 1:1 + 5-Minute Full-Stack Integration Guide. | [**Inspect & Get Full Stack →**](https://gusikows5.github.io/orbisforge/#buy-bundle_4999) |
-| **OrbisBattlePass v1.0.0** ($15.99) | Native Java 25 (class v69.0) 50-tier Dual-Track (Free + Tebex VIP) BattlePass, 36 rotating quests & external SQLite WAL anti-dupe ledger. | [**Preview BattlePass →**](https://gusikows5.github.io/orbisforge/#buy-battlepass_1599) |
-| **Skyblock & Lifesteal Setup v1.0.0** ($19.99) | 3-world Hytale Java 25 setup, 7-tier permissions, exploit-audited shop catalog & Pre-Flight AOT safety harness. | [**Preview Server Setup →**](https://gusikows5.github.io/orbisforge/#buy-skyblock_1999) |
-| **OrbisStore Tebex Theme v1.0.0** ($24.99) | Mode A Zero-VPS Static Headless SPA (## Attribution & License/mo on Cloudflare Pages via Tebex.js modal) + Mode B 17-file Hosted Twig suite. | [**Preview Tebex Store →**](https://gusikows5.github.io/orbisforge/#buy-orbisstore_2499) |
+| **Complete Commercial Bundle** (**$49.99** — *Save $10.98*) | All 3 production releases below pre-wired 1:1 + 5-Minute Full-Stack Integration Guide. | [**Inspect & Get Full Stack →**](https://orbisforge.dev/#buy-bundle_4999) |
+| **OrbisBattlePass v1.0.0** ($15.99) | Native Java 25 (class v69.0) 50-tier Dual-Track (Free + Tebex VIP) BattlePass, 36 rotating quests & external SQLite WAL anti-dupe ledger. | [**Preview BattlePass →**](https://orbisforge.dev/#buy-battlepass_1599) |
+| **Skyblock & Lifesteal Setup v1.0.0** ($19.99) | 3-world Hytale Java 25 setup, 7-tier permissions, exploit-audited shop catalog & Pre-Flight AOT safety harness. | [**Preview Server Setup →**](https://orbisforge.dev/#buy-skyblock_1999) |
+| **OrbisStore Tebex Theme v1.0.0** ($24.99) | Mode A Zero-VPS Static Headless SPA (## Attribution & License/mo on Cloudflare Pages via Tebex.js modal) + Mode B 17-file Hosted Twig suite. | [**Preview Tebex Store →**](https://orbisforge.dev/#buy-orbisstore_2499) |
 
 Building your own Java 25 plugin? Grab our free MIT starter & JAR bytecode auditor: [**hytale-java25-sqlite-starter**](https://github.com/gusikows5/hytale-java25-sqlite-starter).
 
@@ -150,6 +150,7 @@ Building your own Java 25 plugin? Grab our free MIT starter & JAR bytecode audit
 
 ## Attribution & License
 
-- **Built by OrbisForge (BuiltByBit Resource #144022)** — [View Official BuiltByBit Resource Listing](https://gusikows5.github.io/orbisforge/)
+- **Built by OrbisForge (BuiltByBit Resource #144022)** — [View Official BuiltByBit Resource Listing](https://orbisforge.dev/)
 - Released under the [MIT License](LICENSE). Free for personal, community, commercial hosting panel, and CI/CD use.
+
 
