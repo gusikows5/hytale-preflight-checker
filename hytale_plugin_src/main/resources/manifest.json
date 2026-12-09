@@ -1,0 +1,18 @@
+{
+  "Group": "OrbisForge",
+  "Name": "OrbisPreFlight",
+  "Version": "1.0.0",
+  "Description": "Automated Java 25 AOT cache, Assets.zip EOCD, auth.key hygiene, mods SLF4J collision & safe config backup utility for Hytale servers.",
+  "Authors": [
+    {
+      "Name": "OrbisForge"
+    }
+  ],
+  "Website": "https://orbisforge.dev",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "Main": "gg.orbisforge.preflight.OrbisPreFlightPlugin"
+}
